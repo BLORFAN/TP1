@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TP1 : Étude d'un circuit électrique de base</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 20px;
+            color: #333;
+        }
+        .header {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+        .header h1 {
+            margin-bottom: 5px;
+        }
+        .info-line {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 20px;
+        }
+        .section {
+            margin-bottom: 30px;
+        }
+        .section h2 {
+            border-bottom: 2px solid #333;
+            padding-bottom: 5px;
+        }
+        .objectives, .instructions {
+            margin-left: 20px;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+        }
+        th, td {
+            border: 1px solid #ddd;
+            padding: 8px;
+            text-align: center;
+        }
+        th {
+            background-color: #f2f2f2;
+        }
+        .questions {
+            margin-left: 20px;
+        }
+        .evaluation {
+            margin-top: 30px;
+        }
+        .footer {
+            text-align: right;
+            margin-top: 40px;
+            font-style: italic;
+        }
+        .page-break {
+            page-break-before: always;
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>TP1 : Étude d'un circuit électrique de base avec interrupteur, lampe et ventilateur</h1>
+        <div class="info-line">
+            <div><strong>Nom :</strong> ___________________</div>
+            <div><strong>Prénom :</strong> ___________________</div>
+            <div><strong>Classe :</strong> ___________________</div>
+        </div>
+    </div>
+
+    <div class="section">
+        <h2>Objectifs :</h2>
+        <p><strong>"N'oubliez pas de commencer par vous rendre sur le site web 
+        <a href="https://www.tinkercad.com/dashboard">https://www.tinkercad.com/dashboard</a> 
+        et de vous y connecter en utilisant votre compte Gmail gratuitement."</strong></p>
+        
+        <ul class="objectives">
+            <li>Comprendre les bases du circuit électrique (branche, nœud, loi d'Ohm).</li>
+            <li>Étudier les effets de la tension et de l'intensité sur les composants.</li>
+            <li>Remplir un tableau de mesures pour analyser les résultats.</li>
+        </ul>
+    </div>
+
+    <div class="section">
+        <h2>Matériel nécessaire (virtuel dans Tinkercad) :</h2>
+        <ul>
+            <li>Source de tension (pile ou alimentation DC).</li>
+            <li>1 interrupteur.</li>
+            <li>1 lampe (ampoule).</li>
+            <li>1 ventilateur (motor DC).</li>
+            <li>1 multimètre.</li>
+            <li>1 résistance variable.</li>
+            <li>Fils de connexion.</li>
+        </ul>
+    </div>
+
+    <div class="section">
+        <h2>Consignes pour le montage :</h2>
+        <ol class="instructions">
+            <li>Connectez une source de tension (6V) à un circuit contenant un interrupteur, une lampe et un ventilateur branchés en parallèle.</li>
+            <li>Ajoutez une résistance variable en série avec le circuit pour moduler le courant.</li>
+            <li>Utilisez un multimètre pour mesurer la tension aux bornes des composants et l'intensité du courant.</li>
+        </ol>
+    </div>
+
+    <div class="footer">
+        <p><strong>A.BLORFAN année 2025/2026 lycée ORT</strong> 1/2</p>
+    </div>
+
+    <div class="page-break"></div>
+
+    <div class="section">
+        <h2>Procédure :</h2>
+        <ol>
+            <li>Montez le circuit dans Tinkercad en suivant le schéma fourni par le professeur.</li>
+            <li>Allumez l'interrupteur et observez le comportement de la lampe et du ventilateur.</li>
+            <li>Variez la résistance et notez les mesures suivantes dans le tableau :
+                <ul>
+                    <li>Tension aux bornes de la lampe.</li>
+                    <li>Tension aux bornes du ventilateur.</li>
+                    <li>Intensité totale dans le circuit.</li>
+                </ul>
+            </li>
+            <li>Remplissez le tableau de résultats pour plusieurs valeurs de résistance.</li>
+        </ol>
+    </div>
+
+    <div class="section">
+        <h2>Tableau de mesures :</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>Résistance (Ω)</th>
+                    <th>Tension lampe (V)</th>
+                    <th>Tension ventilateur (V)</th>
+                    <th>Intensité totale (A)</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>100</td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                </tr>
+                <tr>
+                    <td>200</td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                </tr>
+                <tr>
+                    <td>300</td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                </tr>
+                <tr>
+                    <td>400</td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                </tr>
+                <tr>
+                    <td>500</td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <div class="section">
+        <h2>Questions à répondre après l'expérience :</h2>
+        <ol class="questions">
+            <li>Quelle est l'influence de la résistance variable sur l'intensité et la luminosité de la lampe ?</li>
+            <li>Pourquoi la tension aux bornes des composants reste-t-elle constante ?</li>
+            <li>Expliquez comment ce montage respecte la loi d'Ohm.</li>
+        </ol>
+    </div>
+
+    <div class="section evaluation">
+        <h2>Évaluation :</h2>
+        <ul>
+            <li>Clarté du montage sur Tinkercad.</li>
+            <li>Exactitude des mesures et remplissage du tableau.</li>
+            <li>Pertinence des réponses aux questions.</li>
+        </ul>
+    </div>
+
+    <div class="footer">
+        <p><strong>A.BLORFAN année 2025/2026 lycée ORT</strong> 2/2</p>
+    </div>
+</body>
+</html>
